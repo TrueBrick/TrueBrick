@@ -1,6 +1,6 @@
 # Olá, eu sou o Rodrigo 👋
 
-Construo projetos para aprender de verdade e documento cada etapa do processo. Curso Engenharia de Software na FIAP desde agosto de 2026: Fases 1 e 2 concluídas, aguardando o início da Fase 3.
+Construo projetos para aprender de verdade e documento cada etapa do processo. Curso Engenharia de Software na FIAP desde agosto de 2026.
 
 ## 🎯 Foco atual
 
