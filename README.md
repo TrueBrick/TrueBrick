@@ -129,6 +129,4 @@ Aberto a conversar sobre oportunidades de entrada em back-end, projetos e automa
 
 **LinkedIn:** [Rodrigo Guimarães Oliveira](https://www.linkedin.com/in/rodrigo-guimar%C3%A3es-oliveira-a923b8412/)
 
-<!-- Opcional: incluir um e-mail profissional público, por exemplo
-**E-mail:** [seu-email](mailto:seu-email)
--->
+**E-mail:** [rgoliveira.dev@gmail.com](mailto:rgoliveira.dev@gmail.com)
