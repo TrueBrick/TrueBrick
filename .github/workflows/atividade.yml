@@ -1,0 +1,40 @@
+name: Atividade recente
+
+# Atualiza a lista de repositórios recentes do README uma vez por semana.
+# Usa apenas o GITHUB_TOKEN automático do Actions: nenhum segredo precisa ser criado.
+on:
+  schedule:
+    - cron: "23 10 * * 1" # segundas, 07:23 em Brasília
+  workflow_dispatch: # permite rodar manualmente pela aba Actions
+
+permissions:
+  contents: write # mínimo necessário para gravar o README neste repositório
+
+concurrency:
+  group: atividade
+  cancel-in-progress: true
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Gerar lista de repositórios recentes
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PERFIL_USUARIO: ${{ github.repository_owner }}
+        run: python3 scripts/atividade.py
+
+      - name: Commit, somente se a lista mudou
+        run: |
+          if git diff --quiet; then
+            echo "Nada mudou."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md README.en.md
+          git commit -m "docs: atualiza atividade recente"
+          git push

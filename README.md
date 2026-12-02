@@ -1,44 +1,134 @@
-# Olá, eu sou o Rodrigo 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Rodrigo Guimarães Oliveira, estudante de Engenharia de Software na FIAP. Foco em back-end Python, automação e produto.">
+</picture>
 
-Construo projetos para aprender de verdade e documento cada etapa do processo. Curso Engenharia de Software na FIAP desde agosto de 2026.
+<p align="center">
+  <strong>Rodrigo Guimarães Oliveira</strong> · Estudante de Engenharia de Software na FIAP · Uberlândia, MG<br>
+  <sub>Português · <a href="README.en.md">English</a></sub>
+</p>
 
-## 🎯 Foco atual
+## Apresentação
 
-- Ciclo 2 concluído: API própria em FastAPI, com Pydantic e SQLite, publicada no GitHub
-- Engenharia de Software na FIAP: Fases 1, 2 e 3 concluídas, Fase 4 em andamento. 
-- Próximo ciclo (Engenharia Profissional): autenticação, testes automatizados, PostgreSQL, Docker e deploy
-- Construindo projetos reais a cada etapa, sem pular a prática
+Sou empresário em transição de carreira para tecnologia. Estou no primeiro ano de Engenharia de Software na FIAP e direciono meus estudos para **back-end com Python** e **automação**.
 
-## 🛠 Stack atual
+Da gestão do meu próprio negócio trago visão de produto: entender onde a operação perde tempo e dinheiro, priorizar o que resolve o problema e responder pelo que foi entregue. Por isso, cada projeto meu começa por um problema concreto, não pela ferramenta.
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/-SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+Documento as decisões e o que quebrou em cada repositório, na seção *Decisões e aprendizados*. Uso IA como tutor e assistente de código, e deixo isso explícito. São 29 anos de jiu-jitsu, e levo para o estudo o mesmo método: repetição, correção e nenhuma etapa pulada.
 
-## 📌 Projetos em destaque
+## Momento atual
 
-- **[api-relatorio-investimentos](https://github.com/rgoliveira-dev/api-relatorio-investimentos)** — API REST completa em FastAPI, com validação Pydantic e persistência em SQLite. CRUD de investimentos + endpoint de relatório com agregação SQL.
-- **[banco-investimentos-sqlite](https://github.com/rgoliveira-dev/banco-investimentos-sqlite)** — mini biblioteca Python + SQLite para gerenciar uma carteira de investimentos: modelagem relacional, JOINs e agregações.
-- **[relatorio-automatico](https://github.com/rgoliveira-dev/relatorio-automatico)** — relatório financeiro automatizado em Python, com leitura de CSV e cálculo de rentabilidade.
-- **[integrador-apis-cripto-cambio](https://github.com/rgoliveira-dev/integrador-apis-cripto-cambio)** — valida o preço do Bitcoin em BRL cruzando duas APIs públicas independentes. Python + requests.
-- **[cotacao-cripto](https://github.com/rgoliveira-dev/cotacao-cripto)** — página web que consome a API da CoinGecko em tempo real (HTML, CSS, JavaScript).
-- **[agenda-contatos-cli](https://github.com/rgoliveira-dev/agenda-contatos-cli)** — agenda de contatos em linha de comando com Python puro: cadastro, busca, edição e validação de entrada.
-- **[organizador-arquivos](https://github.com/rgoliveira-dev/organizador-arquivos)** — automação de organização de arquivos por tipo.
-- **[gerenciador-tarefas-cli](https://github.com/rgoliveira-dev/gerenciador-tarefas-cli)** — gerenciador de tarefas via linha de comando, em Python com POO.
+- **Formação:** Engenharia de Software na FIAP, desde agosto de 2026.
+- **Base já construída:** uma API REST com FastAPI, Pydantic e SQLite; scripts de automação e integração de APIs em Python; um protótipo web em grupo publicado no GitHub Pages.
+- **Próximo ciclo de estudo:** autenticação, testes automatizados, PostgreSQL, Docker e deploy.
+- **Problemas que me interessam:** automação de rotinas de pequenas empresas, organização de dados financeiros, ferramentas de estudo e serviços de utilidade pública.
 
-## 📖 Como estudo
+## Tecnologias
 
-Sigo uma rotina diária com prática obrigatória a cada aula, documentação de cada projeto e revisão semanal, sem pular etapa. Todo projeto aqui reflete um conceito aplicado de verdade, não só teoria.
+**Usadas nos meus repositórios**<br>
+<sub>Cada uma aparece em pelo menos um projeto público meu.</sub>
 
-Uso IA como tutor para explicar, revisar código e me questionar, e registro em nota o que entendi de cada etapa, incluindo os erros. Cada projeto aqui traz no README as decisões que tomei e o que quebrou no caminho.
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/python-dark.svg"><img src="assets/stack/python-light.svg" alt="Python" width="84" height="72"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/fastapi-dark.svg"><img src="assets/stack/fastapi-light.svg" alt="FastAPI" width="84" height="72"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/pydantic-dark.svg"><img src="assets/stack/pydantic-light.svg" alt="Pydantic" width="84" height="72"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/sqlite-dark.svg"><img src="assets/stack/sqlite-light.svg" alt="SQLite" width="84" height="72"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/html5-dark.svg"><img src="assets/stack/html5-light.svg" alt="HTML" width="84" height="72"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/css-dark.svg"><img src="assets/stack/css-light.svg" alt="CSS" width="84" height="72"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/javascript-dark.svg"><img src="assets/stack/javascript-light.svg" alt="JavaScript" width="84" height="72"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/git-dark.svg"><img src="assets/stack/git-light.svg" alt="Git" width="84" height="72"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/github-dark.svg"><img src="assets/stack/github-light.svg" alt="GitHub Pages" width="84" height="72"></picture>
+</p>
 
-Vinte e nove anos de jiu-jitsu me ensinaram a estudar assim: repetição, correção e nenhuma etapa pulada. Faixa-preta 3º grau.
+<sub>Python · FastAPI · Pydantic · SQLite e SQL · HTML · CSS · JavaScript · Git · GitHub Pages</sub>
 
----
+**Em aprendizado**<br>
+<sub>Presentes em projetos meus em andamento. Ainda estou aprendendo e não as considero dominadas.</sub>
 
-💬 Aberto a trocar ideia sobre tecnologia, automação e carreira em dev.
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/typescript-dark.svg"><img src="assets/stack/typescript-light.svg" alt="TypeScript" width="84" height="72"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/react-dark.svg"><img src="assets/stack/react-light.svg" alt="React" width="84" height="72"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/nodedotjs-dark.svg"><img src="assets/stack/nodedotjs-light.svg" alt="Node.js" width="84" height="72"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/googlegemini-dark.svg"><img src="assets/stack/googlegemini-light.svg" alt="Gemini API" width="84" height="72"></picture>
+</p>
+
+<sub>TypeScript · React · Node.js · Gemini API · Playwright</sub>
+
+**Próximos estudos** · PostgreSQL, Docker, testes com pytest, autenticação e deploy.
+
+## Projetos selecionados
+
+### [AquaAlert](https://github.com/rgoliveira-dev/aquaalert)
+`Acadêmico em grupo` `FIAP · Global Solution 2026`
+
+**Problema.** Os alertas de enchente e deslizamento costumam ser genéricos: não dizem para onde ir, não confirmam se a pessoa está segura e não ajudam quem não consegue sair de casa sozinho.<br>
+**Solução.** Protótipo com dois lados: app do morador (alerta com instruções, caminho até o abrigo, pedido de ajuda e reporte de risco) e painel da Defesa Civil. O nível do bairro vem de uma regra simples que soma chuva prevista, risco do local e reportes confirmados; a rota até o abrigo evita as quadras do rio.<br>
+**Tecnologias.** HTML, CSS e JavaScript puro, sem bibliotecas, com recursos de acessibilidade (teclado, alto contraste, leitura do alerta em voz alta).<br>
+**Minha contribuição.** Líder técnico do grupo CoreForge (5 integrantes), responsável pelo simulador do app e pela integração das páginas.<br>
+**Links.** [Repositório](https://github.com/rgoliveira-dev/aquaalert) · [Site publicado](https://rgoliveira-dev.github.io/aquaalert/) · [Vídeo pitch](https://www.youtube.com/watch?v=-1qhXfkg5fI)
+
+### [API Relatório de Investimentos](https://github.com/rgoliveira-dev/api-relatorio-investimentos)
+`Projeto de estudo` `Individual`
+
+**Problema.** Acompanhar uma carteira exige registrar cada aplicação e consolidar o resultado por tipo de ativo.<br>
+**Solução.** API REST com CRUD de investimentos e a rota `/relatorio`, que agrega por tipo de ativo e calcula lucro e retorno da carteira. Os dados ficam em SQLite e sobrevivem a reinícios.<br>
+**Tecnologias.** Python, FastAPI, Pydantic, SQLite.<br>
+**Minha contribuição.** Desenvolvimento completo; o repositório documenta endpoints, arquitetura e decisões. Ainda sem testes automatizados e sem deploy.<br>
+**Links.** [Repositório](https://github.com/rgoliveira-dev/api-relatorio-investimentos)
+
+### [StudyRound](https://github.com/rgoliveira-dev/StudyRound)
+`Projeto próprio` `MVP em desenvolvimento`
+
+**Problema.** Quem estuda sozinho tem dificuldade de transformar um conteúdo grande em metas diárias e manter constância.<br>
+**Solução.** App web que liga cada meta a blocos Pomodoro, registra progresso com XP, sequência e medalhas, e oferece tutor de IA por texto e voz.<br>
+**Tecnologias.** TypeScript, React, Vite, Tailwind CSS, Express, Gemini API.<br>
+**Minha contribuição.** Concepção do produto, regras de gamificação e documentação. A base da aplicação foi criada com apoio do Google AI Studio. Dados ainda ficam só no navegador.<br>
+**Links.** [Repositório](https://github.com/rgoliveira-dev/StudyRound)
+
+### [Coletor de PDFs para NotebookLM](https://github.com/rgoliveira-dev/coletor-pdfs-notebooklm)
+`Ferramenta própria` `Automação`
+
+**Problema.** O NotebookLM não importa páginas protegidas por verificação antibot ou carregadas por JavaScript.<br>
+**Solução.** Script que abre o Chrome visível, pausa para a pessoa resolver verificações manualmente, extrai o texto real e gera um PDF pesquisável por página, com relatório em JSON. Não contorna nenhuma proteção.<br>
+**Tecnologias.** Node.js, Playwright.<br>
+**Minha contribuição.** Projeto individual, da definição do escopo à documentação de instalação em macOS e Windows.<br>
+**Links.** [Repositório](https://github.com/rgoliveira-dev/coletor-pdfs-notebooklm)
+
+<details>
+<summary><strong>Outros projetos de estudo</strong></summary>
+<br>
+
+- [`integrador-apis-cripto-cambio`](https://github.com/rgoliveira-dev/integrador-apis-cripto-cambio) · cruza duas APIs públicas para validar o preço do Bitcoin em reais. Python e requests.
+- [`banco-investimentos-sqlite`](https://github.com/rgoliveira-dev/banco-investimentos-sqlite) · modelagem relacional, JOINs e agregações sobre uma carteira. Python e SQLite.
+- [`relatorio-automatico`](https://github.com/rgoliveira-dev/relatorio-automatico) · lê um CSV de investimentos e gera relatório de rentabilidade. Python.
+- [`organizador-arquivos`](https://github.com/rgoliveira-dev/organizador-arquivos) · organiza arquivos por tipo, com execução idempotente. Python.
+- [`agenda-contatos-cli`](https://github.com/rgoliveira-dev/agenda-contatos-cli) · agenda em linha de comando com validação de entrada. Python.
+- [`gerenciador-tarefas-cli`](https://github.com/rgoliveira-dev/gerenciador-tarefas-cli) · tarefas em linha de comando com POO. Python.
+- [`cotacao-cripto`](https://github.com/rgoliveira-dev/cotacao-cripto) · página que consome a API da CoinGecko. HTML, CSS e JavaScript.
+- [`meu-portfolio-html-css-js`](https://github.com/rgoliveira-dev/meu-portfolio-html-css-js) · site pessoal com fundamentos de front-end.
+
+</details>
+
+## Atividade recente
+
+Repositórios públicos atualizados mais recentemente. Um workflow deste repositório refaz a lista toda semana; o gráfico de contribuições do GitHub aparece mais abaixo nesta página.
+
+<!-- ATIVIDADE:INICIO -->
+- [`aquaalert`](https://github.com/rgoliveira-dev/aquaalert) · JavaScript · atualizado em 19 nov 2026
+- [`StudyRound`](https://github.com/rgoliveira-dev/StudyRound) · TypeScript · atualizado em 28 out 2026
+- [`agenda-contatos-cli`](https://github.com/rgoliveira-dev/agenda-contatos-cli) · Python · atualizado em 17 out 2026
+- [`gerenciador-tarefas-cli`](https://github.com/rgoliveira-dev/gerenciador-tarefas-cli) · Python · atualizado em 23 ago 2026
+- [`meu-portfolio-html-css-js`](https://github.com/rgoliveira-dev/meu-portfolio-html-css-js) · HTML · atualizado em 23 ago 2026
+
+<sub>Lista gerada a partir dos repositórios públicos em 2 dez 2026.</sub>
+<!-- ATIVIDADE:FIM -->
+
+## Contato
+
+Aberto a conversar sobre oportunidades de entrada em back-end, projetos e automação.
+
+**LinkedIn:** [Rodrigo Guimarães Oliveira](https://www.linkedin.com/in/rodrigo-guimar%C3%A3es-oliveira-a923b8412/)
+
+<!-- Opcional: incluir um e-mail profissional público, por exemplo
+**E-mail:** [seu-email](mailto:seu-email)
+-->
