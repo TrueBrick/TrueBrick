@@ -114,13 +114,13 @@ Every repository documents my decisions and what broke along the way, in a *Deci
 Most recently updated public repositories. A workflow in this repository refreshes the list every week; GitHub's contribution graph is further down this page.
 
 <!-- ATIVIDADE:INICIO -->
-- [`aquaalert`](https://github.com/rgoliveira-dev/aquaalert) · JavaScript · updated Nov 19, 2026
-- [`StudyRound`](https://github.com/rgoliveira-dev/StudyRound) · TypeScript · updated Oct 28, 2026
-- [`agenda-contatos-cli`](https://github.com/rgoliveira-dev/agenda-contatos-cli) · Python · updated Oct 17, 2026
-- [`gerenciador-tarefas-cli`](https://github.com/rgoliveira-dev/gerenciador-tarefas-cli) · Python · updated Aug 23, 2026
-- [`meu-portfolio-html-css-js`](https://github.com/rgoliveira-dev/meu-portfolio-html-css-js) · HTML · updated Aug 23, 2026
+- [`coletor-pdfs-notebooklm`](https://github.com/rgoliveira-dev/coletor-pdfs-notebooklm) · JavaScript · updated Dec 2, 2026
+- [`meu-portfolio-html-css-js`](https://github.com/rgoliveira-dev/meu-portfolio-html-css-js) · HTML · updated Dec 2, 2026
+- [`agenda-contatos-cli`](https://github.com/rgoliveira-dev/agenda-contatos-cli) · Python · updated Dec 2, 2026
+- [`StudyRound`](https://github.com/rgoliveira-dev/StudyRound) · TypeScript · updated Dec 2, 2026
+- [`aquaalert`](https://github.com/rgoliveira-dev/aquaalert) · JavaScript · updated Dec 2, 2026
 
-<sub>Generated from public repositories on Dec 2, 2026.</sub>
+<sub>Generated from the public GitHub API on Dec 2, 2026.</sub>
 <!-- ATIVIDADE:FIM -->
 
 ## Contact
