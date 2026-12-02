@@ -22,14 +22,14 @@ Construo projetos para aprender de verdade e documento cada etapa do processo. C
 
 ## 📌 Projetos em destaque
 
-- **[api-relatorio-investimentos](https://github.com/TrueBrick/api-relatorio-investimentos)** — API REST completa em FastAPI, com validação Pydantic e persistência em SQLite. CRUD de investimentos + endpoint de relatório com agregação SQL.
-- **[banco-investimentos-sqlite](https://github.com/TrueBrick/banco-investimentos-sqlite)** — mini biblioteca Python + SQLite para gerenciar uma carteira de investimentos: modelagem relacional, JOINs e agregações.
-- **[relatorio-automatico](https://github.com/TrueBrick/relatorio-automatico)** — relatório financeiro automatizado em Python, com leitura de CSV e cálculo de rentabilidade.
-- **[integrador-apis-cripto-cambio](https://github.com/TrueBrick/integrador-apis-cripto-cambio)** — valida o preço do Bitcoin em BRL cruzando duas APIs públicas independentes. Python + requests.
-- **[cotacao-cripto](https://github.com/TrueBrick/cotacao-cripto)** — página web que consome a API da CoinGecko em tempo real (HTML, CSS, JavaScript).
-- **[agenda-contatos-cli](https://github.com/TrueBrick/agenda-contatos-cli)** — agenda de contatos em linha de comando com Python puro: cadastro, busca, edição e validação de entrada.
-- **[organizador-arquivos](https://github.com/TrueBrick/organizador-arquivos)** — automação de organização de arquivos por tipo.
-- **[gerenciador-tarefas-cli](https://github.com/TrueBrick/gerenciador-tarefas-cli)** — gerenciador de tarefas via linha de comando, em Python com POO.
+- **[api-relatorio-investimentos](https://github.com/rgoliveira-dev/api-relatorio-investimentos)** — API REST completa em FastAPI, com validação Pydantic e persistência em SQLite. CRUD de investimentos + endpoint de relatório com agregação SQL.
+- **[banco-investimentos-sqlite](https://github.com/rgoliveira-dev/banco-investimentos-sqlite)** — mini biblioteca Python + SQLite para gerenciar uma carteira de investimentos: modelagem relacional, JOINs e agregações.
+- **[relatorio-automatico](https://github.com/rgoliveira-dev/relatorio-automatico)** — relatório financeiro automatizado em Python, com leitura de CSV e cálculo de rentabilidade.
+- **[integrador-apis-cripto-cambio](https://github.com/rgoliveira-dev/integrador-apis-cripto-cambio)** — valida o preço do Bitcoin em BRL cruzando duas APIs públicas independentes. Python + requests.
+- **[cotacao-cripto](https://github.com/rgoliveira-dev/cotacao-cripto)** — página web que consome a API da CoinGecko em tempo real (HTML, CSS, JavaScript).
+- **[agenda-contatos-cli](https://github.com/rgoliveira-dev/agenda-contatos-cli)** — agenda de contatos em linha de comando com Python puro: cadastro, busca, edição e validação de entrada.
+- **[organizador-arquivos](https://github.com/rgoliveira-dev/organizador-arquivos)** — automação de organização de arquivos por tipo.
+- **[gerenciador-tarefas-cli](https://github.com/rgoliveira-dev/gerenciador-tarefas-cli)** — gerenciador de tarefas via linha de comando, em Python com POO.
 
 ## 📖 Como estudo
 
