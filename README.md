@@ -1,9 +1,10 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Rodrigo Guimarães Oliveira, estudante de Engenharia de Software na FIAP. Foco em back-end Python, IA aplicada e automação.">
+  <img src="assets/banner-light.svg" width="100%" alt="Rodrigo Guimarães Oliveira, estudante de Engenharia de Software na FIAP. Back-end Python e IA aplicada: APIs, LLMs e automação.">
 </picture>
 
 <p align="center">
+  <strong>Back-end Python e IA aplicada</strong> · APIs, LLMs e automação<br>
   <strong>Rodrigo Guimarães Oliveira</strong> · Estudante de Engenharia de Software na FIAP · Uberlândia, MG<br>
   <a href="https://rgoliveira-dev.github.io/">Portfólio</a> · <a href="https://www.linkedin.com/in/rodrigo-guimar%C3%A3es-oliveira-a923b8412/">LinkedIn</a> · <a href="mailto:rgoliveira.dev@gmail.com">E-mail</a><br>
   <sub>Português · <a href="README.en.md">English</a></sub>
