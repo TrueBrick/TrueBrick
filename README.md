@@ -1,16 +1,17 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Rodrigo Guimarães Oliveira, estudante de Engenharia de Software na FIAP. Foco em back-end Python, automação e produto.">
+  <img src="assets/banner-light.svg" width="100%" alt="Rodrigo Guimarães Oliveira, estudante de Engenharia de Software na FIAP. Foco em back-end Python, IA aplicada e automação.">
 </picture>
 
 <p align="center">
   <strong>Rodrigo Guimarães Oliveira</strong> · Estudante de Engenharia de Software na FIAP · Uberlândia, MG<br>
+  <a href="https://rgoliveira-dev.github.io/">Portfólio</a> · <a href="https://www.linkedin.com/in/rodrigo-guimar%C3%A3es-oliveira-a923b8412/">LinkedIn</a> · <a href="mailto:rgoliveira.dev@gmail.com">E-mail</a><br>
   <sub>Português · <a href="README.en.md">English</a></sub>
 </p>
 
 ## Apresentação
 
-Sou empresário em transição de carreira para tecnologia. Estou no primeiro ano de Engenharia de Software na FIAP e direciono meus estudos para **back-end com Python** e **automação**.
+Sou empresário em transição de carreira para tecnologia. Estou no primeiro ano de Engenharia de Software na FIAP e direciono meus estudos para **back-end com Python** e **IA aplicada**: APIs, automação e integração de modelos de linguagem (LLMs) a regras de negócio.
 
 Da gestão do meu próprio negócio trago visão de produto: entender onde a operação perde tempo e dinheiro, priorizar o que resolve o problema e responder pelo que foi entregue. Por isso, cada projeto meu começa por um problema concreto, não pela ferramenta.
 
@@ -20,7 +21,7 @@ Documento as decisões e o que quebrou em cada repositório, na seção *Decisõ
 
 - **Formação:** Engenharia de Software na FIAP, desde agosto de 2026.
 - **Base já construída:** uma API REST com FastAPI, Pydantic e SQLite; scripts de automação e integração de APIs em Python; um protótipo web em grupo publicado no GitHub Pages.
-- **Próximo ciclo de estudo:** autenticação, testes automatizados, PostgreSQL, Docker e deploy.
+- **Próximo ciclo de estudo:** testes automatizados, PostgreSQL, Docker, autenticação e deploy; em seguida, integração com LLMs e RAG em back-end Python.
 - **Problemas que me interessam:** automação de rotinas de pequenas empresas, organização de dados financeiros, ferramentas de estudo e serviços de utilidade pública.
 
 ## Tecnologias
@@ -105,7 +106,7 @@ Documento as decisões e o que quebrou em cada repositório, na seção *Decisõ
 - [`agenda-contatos-cli`](https://github.com/rgoliveira-dev/agenda-contatos-cli) · agenda em linha de comando com validação de entrada. Python.
 - [`gerenciador-tarefas-cli`](https://github.com/rgoliveira-dev/gerenciador-tarefas-cli) · tarefas em linha de comando com POO. Python.
 - [`cotacao-cripto`](https://github.com/rgoliveira-dev/cotacao-cripto) · página que consome a API da CoinGecko. HTML, CSS e JavaScript.
-- [`meu-portfolio-html-css-js`](https://github.com/rgoliveira-dev/meu-portfolio-html-css-js) · site pessoal com fundamentos de front-end.
+- [`rgoliveira-dev.github.io`](https://github.com/rgoliveira-dev/rgoliveira-dev.github.io) · meu portfólio, publicado em [rgoliveira-dev.github.io](https://rgoliveira-dev.github.io/). HTML, Tailwind CSS e JavaScript.
 
 </details>
 
@@ -115,7 +116,7 @@ Repositórios públicos atualizados mais recentemente. Um workflow deste reposit
 
 <!-- ATIVIDADE:INICIO -->
 - [`coletor-pdfs-notebooklm`](https://github.com/rgoliveira-dev/coletor-pdfs-notebooklm) · JavaScript · atualizado em 2 dez 2026
-- [`meu-portfolio-html-css-js`](https://github.com/rgoliveira-dev/meu-portfolio-html-css-js) · HTML · atualizado em 2 dez 2026
+- [`rgoliveira-dev.github.io`](https://github.com/rgoliveira-dev/rgoliveira-dev.github.io) · HTML · atualizado em 2 dez 2026
 - [`agenda-contatos-cli`](https://github.com/rgoliveira-dev/agenda-contatos-cli) · Python · atualizado em 2 dez 2026
 - [`StudyRound`](https://github.com/rgoliveira-dev/StudyRound) · TypeScript · atualizado em 2 dez 2026
 - [`aquaalert`](https://github.com/rgoliveira-dev/aquaalert) · JavaScript · atualizado em 2 dez 2026
@@ -125,7 +126,9 @@ Repositórios públicos atualizados mais recentemente. Um workflow deste reposit
 
 ## Contato
 
-Aberto a conversar sobre oportunidades de entrada em back-end, projetos e automação.
+Aberto a conversar sobre oportunidades de entrada em back-end Python e em times que constroem produtos com IA.
+
+**Portfólio:** [rgoliveira-dev.github.io](https://rgoliveira-dev.github.io/)
 
 **LinkedIn:** [Rodrigo Guimarães Oliveira](https://www.linkedin.com/in/rodrigo-guimar%C3%A3es-oliveira-a923b8412/)
 

@@ -1,16 +1,17 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Rodrigo Guimarães Oliveira, Software Engineering student at FIAP. Focused on Python back-end, automation and product.">
+  <img src="assets/banner-light.svg" width="100%" alt="Rodrigo Guimarães Oliveira, Software Engineering student at FIAP. Focused on Python back-end, applied AI and automation.">
 </picture>
 
 <p align="center">
   <strong>Rodrigo Guimarães Oliveira</strong> · Software Engineering student at FIAP · Uberlândia, Brazil<br>
+  <a href="https://rgoliveira-dev.github.io/">Portfolio</a> · <a href="https://www.linkedin.com/in/rodrigo-guimar%C3%A3es-oliveira-a923b8412/">LinkedIn</a> · <a href="mailto:rgoliveira.dev@gmail.com">Email</a><br>
   <sub><a href="README.md">Português</a> · English</sub>
 </p>
 
 ## About
 
-I am a business owner moving into software. I am in my first year of Software Engineering at FIAP, focusing on **Python back-end** and **automation**.
+I am a business owner moving into software. I am in my first year of Software Engineering at FIAP, focusing on **Python back-end** and **applied AI**: APIs, automation and integrating language models (LLMs) with business rules.
 
 Running my own business taught me product thinking: finding where operations lose time and money, prioritizing what solves the problem and owning what gets delivered. That is why each of my projects starts from a concrete problem, not from a tool.
 
@@ -20,7 +21,7 @@ Every repository documents my decisions and what broke along the way, in a *Deci
 
 - **Education:** Software Engineering at FIAP (São Paulo, online), since August 2026.
 - **Built so far:** a REST API with FastAPI, Pydantic and SQLite; Python automation and API integration scripts; a group web prototype published on GitHub Pages.
-- **Next study cycle:** authentication, automated tests, PostgreSQL, Docker and deployment.
+- **Next study cycle:** automated tests, PostgreSQL, Docker, authentication and deployment; then LLM integration and RAG in Python back-ends.
 - **Problems I care about:** automating small-business routines, organizing financial data, study tools and public-safety services.
 
 ## Technologies
@@ -105,7 +106,7 @@ Every repository documents my decisions and what broke along the way, in a *Deci
 - [`agenda-contatos-cli`](https://github.com/rgoliveira-dev/agenda-contatos-cli) · command-line contact book with input validation. Python.
 - [`gerenciador-tarefas-cli`](https://github.com/rgoliveira-dev/gerenciador-tarefas-cli) · command-line task manager with OOP. Python.
 - [`cotacao-cripto`](https://github.com/rgoliveira-dev/cotacao-cripto) · page that consumes the CoinGecko API. HTML, CSS and JavaScript.
-- [`meu-portfolio-html-css-js`](https://github.com/rgoliveira-dev/meu-portfolio-html-css-js) · personal site built on front-end fundamentals.
+- [`rgoliveira-dev.github.io`](https://github.com/rgoliveira-dev/rgoliveira-dev.github.io) · my portfolio, live at [rgoliveira-dev.github.io](https://rgoliveira-dev.github.io/) (Portuguese). HTML, Tailwind CSS and JavaScript.
 
 </details>
 
@@ -115,7 +116,7 @@ Most recently updated public repositories. A workflow in this repository refresh
 
 <!-- ATIVIDADE:INICIO -->
 - [`coletor-pdfs-notebooklm`](https://github.com/rgoliveira-dev/coletor-pdfs-notebooklm) · JavaScript · updated Dec 2, 2026
-- [`meu-portfolio-html-css-js`](https://github.com/rgoliveira-dev/meu-portfolio-html-css-js) · HTML · updated Dec 2, 2026
+- [`rgoliveira-dev.github.io`](https://github.com/rgoliveira-dev/rgoliveira-dev.github.io) · HTML · updated Dec 2, 2026
 - [`agenda-contatos-cli`](https://github.com/rgoliveira-dev/agenda-contatos-cli) · Python · updated Dec 2, 2026
 - [`StudyRound`](https://github.com/rgoliveira-dev/StudyRound) · TypeScript · updated Dec 2, 2026
 - [`aquaalert`](https://github.com/rgoliveira-dev/aquaalert) · JavaScript · updated Dec 2, 2026
@@ -125,7 +126,9 @@ Most recently updated public repositories. A workflow in this repository refresh
 
 ## Contact
 
-Open to talking about entry-level back-end opportunities, projects and automation.
+Open to talking about entry-level Python back-end roles and teams building AI-powered products.
+
+**Portfolio:** [rgoliveira-dev.github.io](https://rgoliveira-dev.github.io/)
 
 **LinkedIn:** [Rodrigo Guimarães Oliveira](https://www.linkedin.com/in/rodrigo-guimar%C3%A3es-oliveira-a923b8412/)
 
